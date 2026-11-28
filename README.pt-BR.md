@@ -39,4 +39,4 @@ Armazenamento local persistente, edição de partidas e estatísticas por rodada
 
 ## Licença
 
-Nenhuma licença foi escolhida. Todos os direitos estão reservados até a escolha pelo autor.
+Distribuído sob a [licença MIT](LICENSE).

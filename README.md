@@ -39,4 +39,4 @@ Persistent local storage, editing entries and more detailed round-level statisti
 
 ## License
 
-No license has been selected. All rights are reserved until the author chooses one.
+Licensed under the [MIT License](LICENSE).
