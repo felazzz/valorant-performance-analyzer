@@ -39,4 +39,4 @@ Persistent local storage, editing entries and more detailed round-level statisti
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+No license is currently provided. Contact the repository owner for permission to reuse the code.
